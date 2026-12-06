@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+
+    <path
+        android:fillColor="#E8EEF0"
+        android:pathData="M0,0h120v120h-120z" />
+
+    <!-- Mancuerna: imatge per defecte quan l'exercici no té imatge -->
+    <path
+        android:fillColor="#9AA8A3"
+        android:pathData="M30,54h60v12h-60z" />
+    <path
+        android:fillColor="#7C8C86"
+        android:pathData="M24,44h10v32h-10z" />
+    <path
+        android:fillColor="#7C8C86"
+        android:pathData="M86,44h10v32h-10z" />
+    <path
+        android:fillColor="#7C8C86"
+        android:pathData="M14,50h6v20h-6z" />
+    <path
+        android:fillColor="#7C8C86"
+        android:pathData="M100,50h6v20h-6z" />
+</vector>

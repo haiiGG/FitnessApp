@@ -1,3 +1,12 @@
+/*
+ * ============================================================
+ *  APUNTS AEA2 · TIPOGRAFIA
+ * ------------------------------------------------------------
+ *  Typography defineix els estils de text de Material 3.
+ *  Aquí només personalitzem bodyLarge; la resta fan servir els
+ *  valors per defecte de MaterialTheme.
+ * ============================================================
+ */
 package cat.insbaixcamp.fitnessapp_haiatghaddari.ui.theme
 
 import androidx.compose.material3.Typography

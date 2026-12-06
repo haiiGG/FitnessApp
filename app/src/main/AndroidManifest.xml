@@ -1,6 +1,20 @@
 <?xml version="1.0" encoding="utf-8"?>
+<!--
+    ============================================================
+     APUNTS AEA2 · ANDROID MANIFEST
+    ============================================================
+     El manifest declara el que necessita l'app:
+       - Permisos (Internet per descarregar els exercicis i les imatges).
+       - Activities (les pantalles; aquí només MainActivity).
+    ============================================================
+-->
 <manifest xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- Sense aquest permís l'app no pot fer peticions HTTP ni carregar imatges. -->
+    <uses-permission android:name="android.permission.INTERNET" />
+    <!-- Permet consultar l'estat de la xarxa (el fa servir Coil/OkHttp). -->
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
 
     <application
         android:allowBackup="true"
@@ -11,6 +25,12 @@
         android:roundIcon="@mipmap/ic_launcher_round"
         android:supportsRtl="true"
         android:theme="@style/Theme.FitnessApp_HaiatGhaddari">
+
+        <!--
+            MainActivity és la pantalla que s'obre en iniciar l'app.
+            exported=true és obligatori perquè el launcher (fora de l'app)
+            la pugui obrir.
+        -->
         <activity
             android:name=".MainActivity"
             android:exported="true"
@@ -18,6 +38,7 @@
             android:theme="@style/Theme.FitnessApp_HaiatGhaddari"
             android:windowSoftInputMode="adjustResize">
             <intent-filter>
+                <!-- MAIN + LAUNCHER = apareix a la llista d'apps del mòbil. -->
                 <action android:name="android.intent.action.MAIN" />
 
                 <category android:name="android.intent.category.LAUNCHER" />

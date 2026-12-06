@@ -1,47 +1,39 @@
+/*
+ *  APUNTS AEA2 · MAIN ACTIVITY (punt d'entrada)
+ * ------------------------------------------------------------
+ *  MainActivity és la primera pantalla que obre Android.
+ *  Aquí només preparem Compose i li diem que dibuixi TrainingScreen.
+ */
 package cat.insbaixcamp.fitnessapp_haiatghaddari
 
+// Imports
 import android.os.Bundle
 import androidx.activity.ComponentActivity
 import androidx.activity.compose.setContent
 import androidx.activity.enableEdgeToEdge
-import androidx.compose.foundation.layout.fillMaxSize
-import androidx.compose.foundation.layout.padding
-import androidx.compose.material3.Scaffold
-import androidx.compose.material3.Text
-import androidx.compose.runtime.Composable
-import androidx.compose.ui.Modifier
-import androidx.compose.ui.tooling.preview.Preview
 import cat.insbaixcamp.fitnessapp_haiatghaddari.ui.theme.FitnessApp_HaiatGhaddariTheme
+import cat.insbaixcamp.fitnessapp_haiatghaddari.ui.screen.TrainingScreen
 
 class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
+
+        /*
+         * enableEdgeToEdge: la app ocupa tota la pantalla, també darrere
+         * de la barra d'estat i la barra de navegació.
+         */
         enableEdgeToEdge()
+
+        /*
+         * setContent és el "setContentView" de Compose.
+         * Dins hi ha les funcions @Composable que es dibuixen.
+         */
         setContent {
+            // El tema defineix colors i tipografia de tota l'app, és com el css.
             FitnessApp_HaiatGhaddariTheme {
-                Scaffold(modifier = Modifier.fillMaxSize()) { innerPadding ->
-                    Greeting(
-                        name = "Android",
-                        modifier = Modifier.padding(innerPadding)
-                    )
-                }
+                // La pantalla real de la pràctica.
+                TrainingScreen()
             }
         }
-    }
-}
-
-@Composable
-fun Greeting(name: String, modifier: Modifier = Modifier) {
-    Text(
-        text = "Hello $name!",
-        modifier = modifier
-    )
-}
-
-@Preview(showBackground = true)
-@Composable
-fun GreetingPreview() {
-    FitnessApp_HaiatGhaddariTheme {
-        Greeting("Android")
     }
 }
