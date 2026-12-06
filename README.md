@@ -1,42 +1,37 @@
-# FitnessApp
+# Fitness App
 
-Aplicació Android feta amb **Kotlin i Jetpack Compose** que mostra un catàleg
-d'exercicis obtingut de l'API pública [ExerciseDB](https://oss.exercisedb.dev/).
+Aplicación Android desarrollada en **Kotlin** con **Jetpack Compose** y
+**Material 3** que muestra un catálogo de ejercicios obtenido de una API remota.
 
-## Funcionalitats
+## Características principales
 
-- Llistat d'exercicis amb **LazyColumn**.
-- **Scroll infinit**: en acostar-se al final es carrega automàticament la pàgina
-  següent (25 exercicis per pàgina).
-- **Imatges** dels exercicis amb Coil 3.
-- **Imatge per defecte** si la imatge no existeix o falla la càrrega.
-- Spinner mentre es carrega i missatge d'error amb botó *Tornar a provar*.
+1. **Entrenamiento (Training)**
+   - Catálogo de ejercicios dinámico obtenido desde una API remota mediante **Retrofit 3**.
+   - Carga de imágenes con **Coil 3**.
+   - Paginación infinita (`loadMore`) con estados de carga y reintento ante errores.
+   - Imagen por defecto cuando una imagen no está disponible.
 
-## Tecnologies
+## Diseño
 
-- Kotlin + Jetpack Compose (Material 3)
-- Retrofit 3 + Gson per a l'API
-- Coil 3 per a les imatges
-- ViewModel per a l'estat i la paginació
+- Paleta personalizada en tonos verdes y naranjas.
+- Tarjetas con bordes redondeados y tema claro/oscuro.
 
-## Estructura
+## Tecnologías
 
-```
-data/          Models, interfície Retrofit i client de l'API
-ui/component/  Targeta d'un exercici
-ui/screen/     Pantalla amb la llista i el scroll infinit
-ui/vm/         ViewModel amb l'estat i la càrrega de pàgines
-```
+- **UI:** Jetpack Compose, Material 3.
+- **Red:** Retrofit 3 + Gson.
+- **Imágenes:** Coil 3 (`coil-compose` y `coil-network-okhttp`).
+- **Estado:** MVVM con `TrainingViewModel`.
+- **Permisos:** `INTERNET` y `ACCESS_NETWORK_STATE`.
 
-## Execució
+## Estructura del proyecto
 
-1. Obre el projecte amb Android Studio.
-2. Sincronitza Gradle.
-3. Executa `app` en un emulador o dispositiu amb connexió a Internet.
-
-Des de terminal:
-
-```bash
-./gradlew :app:assembleDebug
-adb install -r app/build/outputs/apk/debug/app-debug.apk
+```text
+cat.insbaixcamp.fitnessapp_haiatghaddari/
+├── data/           # Modelos, interfaz Retrofit y cliente de la API
+└── ui/
+    ├── component/  # ExerciseItem
+    ├── screen/     # TrainingScreen
+    ├── theme/      # Colores, tipografía y tema
+    └── vm/         # TrainingViewModel
 ```
