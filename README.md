@@ -1,37 +1,37 @@
 # Fitness App
 
-Aplicación Android desarrollada en **Kotlin** con **Jetpack Compose** y
-**Material 3** que muestra un catálogo de ejercicios obtenido de una API remota.
+Aplicació Android desenvolupada en **Kotlin** amb **Jetpack Compose** i
+**Material 3** que mostra un catàleg d'exercicis obtingut d'una API remota.
 
-## Características principales
+## Característiques principals
 
-1. **Entrenamiento (Training)**
-   - Catálogo de ejercicios dinámico obtenido desde una API remota mediante **Retrofit 3**.
-   - Carga de imágenes con **Coil 3**.
-   - Paginación infinita (`loadMore`) con estados de carga y reintento ante errores.
-   - Imagen por defecto cuando una imagen no está disponible.
+1. **Entrenament (Training)**
+   - Catàleg d'exercicis dinàmic obtingut des d'una API remota mitjançant **Retrofit 3**.
+   - Càrrega d'imatges amb **Coil 3**.
+   - Paginació infinita (`loadMore`) amb estats de càrrega i reintent davant d'errors.
+   - Imatge per defecte quan una imatge no està disponible.
 
-## Diseño
+## Disseny
 
-- Paleta personalizada en tonos verdes y naranjas.
-- Tarjetas con bordes redondeados y tema claro/oscuro.
+- Paleta personalitzada en tons verds i taronges.
+- Targetes amb cantonades arrodonides i tema clar/fosc.
 
-## Tecnologías
+## Tecnologies
 
 - **UI:** Jetpack Compose, Material 3.
-- **Red:** Retrofit 3 + Gson.
-- **Imágenes:** Coil 3 (`coil-compose` y `coil-network-okhttp`).
-- **Estado:** MVVM con `TrainingViewModel`.
-- **Permisos:** `INTERNET` y `ACCESS_NETWORK_STATE`.
+- **Xarxa:** Retrofit 3 + Gson.
+- **Imatges:** Coil 3 (`coil-compose` i `coil-network-okhttp`).
+- **Estat:** MVVM amb `TrainingViewModel`.
+- **Permisos:** `INTERNET` i `ACCESS_NETWORK_STATE`.
 
-## Estructura del proyecto
+## Estructura del projecte
 
 ```text
 cat.insbaixcamp.fitnessapp_haiatghaddari/
-├── data/           # Modelos, interfaz Retrofit y cliente de la API
+├── data/           # Models, interfície Retrofit i client de l'API
 └── ui/
     ├── component/  # ExerciseItem
     ├── screen/     # TrainingScreen
-    ├── theme/      # Colores, tipografía y tema
+    ├── theme/      # Colors, tipografia i tema
     └── vm/         # TrainingViewModel
 ```
